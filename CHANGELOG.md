@@ -1,8 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 — 2026-12-29
 
-- **Changed:** requires `rasuvaeff/mcp-openapi` `^0.2`. An allow-listed operation whose
+- **Changed:** requires `rasuvaeff/mcp-openapi` `^0.2` (#8). An allow-listed operation whose
   required request body has no `application/json` (a form, multipart, a stream) is refused
   with `InvalidSpecException` when the server is built: before, the tool had no `body`
   argument and every call was sent without the body. Remove such an operation from
